@@ -1,5 +1,6 @@
 # syntax=docker/dockerfile:1
-FROM python:3.11-slim
+# Using latest python image - definitely don't use in prod but for this purpose it's fine
+FROM python:latest
 
 # Stops docker writing pyc files to disk, then forces docker to sent logs to stdout/err, good for real-time logging
 ENV PYTHONDONTWRITEBYTECODE=1 \
