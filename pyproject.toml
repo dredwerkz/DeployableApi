@@ -1,0 +1,16 @@
+[project]
+name = "deployableapi"
+version = "0.0.1"
+description = "Example deployable API for things and stuff"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.116.1",
+    "uvicorn[standard]>=0.35.0",
+    "pydantic>=2.0.0"
+]
+
+[tool.uvicorn]
+factory = false
+port = 8000
+host = "0.0.0.0"
